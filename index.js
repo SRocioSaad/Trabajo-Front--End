@@ -1,3 +1,5 @@
+// click en inicio me lleva al black friday
+
 const linkInicio = document.querySelector('a[href="#inicio"]');
 
 if (linkInicio) {
@@ -9,6 +11,8 @@ if (linkInicio) {
         });
     });
 }
+
+
 
 const btnCart = document.querySelector('.container-icon');
 const containerCardProducts = document.querySelector('.container-card-products');
@@ -73,7 +77,7 @@ window.addEventListener('click', () => {
     }
 });
 
-// 1. Añadir producto al carrito desde las tarjetas
+//  Añadir producto al carrito desde los items de productos
 if (productosSection) {
     productosSection.addEventListener('click', (e) => {
         const boton = e.target.closest('.info-producto button');
@@ -276,7 +280,7 @@ function iniciarAutoplay() {
     clearInterval(intervaloSlider);
     intervaloSlider = setInterval(() => {
         mostrarSlide(slideActual + 1);
-    }, 5000); // 5000 ms = 5 segundos
+    }, 5000); 
 }
 
 if (slides.length > 0) {
@@ -302,10 +306,9 @@ if (slides.length > 0) {
 }
 
 // --- CUENTA REGRESIVA BLACK FRIDAY ---
-// Ejemplo: termina dentro de 3 días desde que se abre la página (o podés poner una fecha fija)
+
 const fechaFinBlackFriday = new Date(Date.now() + 3 * 24 * 60 * 60 * 1000);
-// Si preferís una fecha fija, reemplazá la línea de arriba por:
-// const fechaFinBlackFriday = new Date('2026-11-30T23:59:59');
+
 
 const diasEl = document.getElementById('dias');
 const horasEl = document.getElementById('horas');
